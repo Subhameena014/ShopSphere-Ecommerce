@@ -29,7 +29,7 @@ Add your project screenshots here.
 ## Installation
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+
 cd ShopSphere-Ecommerce
 npm install
 npm run dev
