@@ -1,16 +1,43 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# ShopSphere – E-Commerce Storefront
 
-Currently, two official plugins are available:
+A responsive e-commerce website built using React and Vite.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- Dynamic product listing using Fake Store API
+- Product details page
+- Search and category filtering
+- Price sorting
+- Add to Cart and Wishlist
+- Quantity management and order summary
+- Checkout form
+- Responsive design
+- Cart data persistence using LocalStorage
 
-## React Compiler
+## Technologies Used
+- React.js
+- Vite
+- React Router DOM
+- Context API
+- CSS
+- Fetch API
+- LocalStorage
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Screenshots
 
-## Expanding the ESLint configuration
+Add your project screenshots here.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Installation
+
+```bash
+
+cd ShopSphere-Ecommerce
+npm install
+npm run dev
+```
+
+## API
+[Fake Store API](https://fakestoreapi.com/)
+
+## AI Assistance
+AI tools were used for coding guidance, debugging and understanding concepts during development.
